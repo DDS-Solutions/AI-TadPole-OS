@@ -1,0 +1,71 @@
+{
+  "summary": {
+    "total": 1159,
+    "failed": 3,
+    "timestamp": "2026-09-20T19:52:06.419732+00:00"
+  },
+  "failures": [
+    {
+      "file": "execution/adversarial_red_team.py",
+      "passed": false,
+      "findings": [
+        "Telemetry Tag 'adversarial_red_team' defined in header but missing from executable log emitters in file body"
+      ],
+      "meta": {
+        "has_note": true,
+        "has_debugging": true,
+        "has_docs": true,
+        "has_invariants": false,
+        "telemetry_tags": [
+          "adversarial_red_team"
+        ],
+        "docs_link": "ARCHITECTURE:Core",
+        "symbols": [],
+        "invariants": [],
+        "witness_tests": [],
+        "local_errors": []
+      }
+    },
+    {
+      "file": "execution/seed_safe_permission_policies.py",
+      "passed": false,
+      "findings": [
+        "Telemetry Tag 'seed_safe_permission_policies' defined in header but missing from executable log emitters in file body"
+      ],
+      "meta": {
+        "has_note": true,
+        "has_debugging": true,
+        "has_docs": true,
+        "has_invariants": false,
+        "telemetry_tags": [
+          "seed_safe_permission_policies"
+        ],
+        "docs_link": "ARCHITECTURE:Security:Permissions",
+        "symbols": [],
+        "invariants": [],
+        "witness_tests": [],
+        "local_errors": []
+      }
+    },
+    {
+      "file": "src/api/errors/api-error.ts",
+      "passed": false,
+      "findings": [
+        "Missing '### AI Assist Note' or '### AI Context Alignment'",
+        "Missing '### \ud83d\udd0d Debugging & Observability'"
+      ],
+      "meta": {
+        "has_note": false,
+        "has_debugging": false,
+        "has_docs": true,
+        "has_invariants": false,
+        "telemetry_tags": [],
+        "docs_link": "ARCHITECTURE:Core",
+        "symbols": [],
+        "invariants": [],
+        "witness_tests": [],
+        "local_errors": []
+      }
+    }
+  ]
+}

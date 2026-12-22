@@ -1,0 +1,2 @@
+# Preserve exact byte line endings for SQLx migrations so SHA-384 checksums never drift across OS checkouts
+server-rs/migrations/*.sql -text
