@@ -1,0 +1,29 @@
+{
+  "entry": [
+    "src/main.tsx",
+    "src/index.html",
+    "scripts/**/*.cjs",
+    "scripts/**/*.js",
+    "scripts/**/*.mjs",
+    "scripts/**/*.ts",
+    "tests/**/*.cjs",
+    "tests/**/*.ts"
+  ],
+  "ignorePatterns": [
+    "dist/**",
+    "node_modules/**",
+    "server-rs/**",
+    ".tmp/**",
+    ".agent/**"
+  ],
+  "rules": {
+    "unused-file": "error",
+    "unused-export": "off",
+    "unused-type": "off",
+    "unused-class-member": "off",
+    "unused-dev-dependency": "warn",
+    "unused-optional-dependency": "off",
+    "circular-dependency": "off",
+    "duplicate-exports": "off"
+  }
+}
